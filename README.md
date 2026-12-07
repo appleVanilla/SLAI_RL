@@ -50,6 +50,10 @@ No data are included. IU-Xray (Open-I) must be downloaded separately; MIMIC-CXR 
 obtained from PhysioNet under its data use agreement. Model weights (LLaVA-Med-1.5, HuatuoGPT-Vision-7B,
 UniMed-CLIP, CheXbert) come from their original releases.
 
+## License
+
+MIT, see [LICENSE](LICENSE). Third-party components keep their own licences (see Acknowledgements).
+
 ## Acknowledgements
 
 MedAlign (Chang et al., AAAI 2026) for the base method and recipe. `src/rl/eval_metrics/glossary.py` is the answer
